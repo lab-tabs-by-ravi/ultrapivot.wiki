@@ -4,11 +4,14 @@ UltraPivot.js is a further extension on the same which provides you more feature
 
 You will still be able to do all the stuff which [PivotTable.js](https://pivottable.js.org/examples/) and [SubTotal.js](http://nagarajanchinnasamy.com/subtotal/examples/) provide right through UltraPivot and with same options as it’s just an extension over them.
 
-Roadmap:
+# Roadmap:
 1. Support synced scroll of column header and row header with data keeping headers sticky.
 2. Support default themes like dark/light/material_dark/material_light
 3. Support configurable font formatting.
 4. Support configurable color formatting.
 5. Support chars in the table like Bar, Line, Area, Shape
 
-Currently, this project is in the development phase and I’ll update the page soon with demos and examples.
+# Demos
+List of demo. You can try out more options in demo as you please. Any suggestions or contribution would be greatly appreciated.
+1. Basic UltraPivot table demo [here](https://jsfiddle.net/raviostwal/ra8ftq0L/)
+
