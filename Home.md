@@ -15,3 +15,4 @@ You will still be able to do all the stuff which [PivotTable.js](https://pivotta
 You can try out more options in the demo as you please. Any suggestions or contribution would be greatly appreciated.
 1. Basic UltraPivot table demo [here](https://jsfiddle.net/raviostwal/ra8ftq0L/)
 2. UltraPivot demo with font formatting [here](https://jsfiddle.net/raviostwal/gzx0fmwb/)
+3. UltraPivot with custom sub-total header labels [here](https://jsfiddle.net/raviostwal/bvp5mqzL/)
