@@ -12,6 +12,6 @@ You will still be able to do all the stuff which [PivotTable.js](https://pivotta
 5. Support chars in the table like Bar, Line, Area, Shape
 
 # Demos
-List of demo. You can try out more options in demo as you please. Any suggestions or contribution would be greatly appreciated.
+You can try out more options in the demo as you please. Any suggestions or contribution would be greatly appreciated.
 1. Basic UltraPivot table demo [here](https://jsfiddle.net/raviostwal/ra8ftq0L/)
-
+2. UltraPivot demo with font formatting [here](https://jsfiddle.net/raviostwal/gzx0fmwb/)
