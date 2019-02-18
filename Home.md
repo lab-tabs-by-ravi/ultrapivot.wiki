@@ -9,7 +9,9 @@ You will still be able to do all the stuff which [PivotTable.js](https://pivotta
 2. Support default themes like dark/light/material_dark/material_light
 3. Support configurable font formatting.
 4. Support configurable color formatting.
-5. Support chars in the table like Bar, Line, Area, Shape
+5. Support context menu
+6. Performance Improvement to handle almost any no of rows/column
+7. Support charts in the table like Bar, Line, Area, Shape
 
 # Demos
 You can try out more options in the demo as you please. Any suggestions or contribution would be greatly appreciated.
